@@ -59,7 +59,7 @@ export default function Dashboard() {
   const token = localStorage.getItem("token");
 
   const fetchExpenses = async () => {
-    const res = await axios.get("http://localhost:5000/api/expense", {
+    const res = await axios.get("https://expense-backend.onrender.com/api/expense", {
       headers: { Authorization: token }
     });
     setExpenses(res.data);
